@@ -1,1 +1,4 @@
 Here you will find the <b>neccessary php-patches</b> to install in linux server to make your website work smooth.
+<br>
+
+<img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlEI4CBMqPLeHypP-Kt9T8FL9h4Zw13nymqPfjqV5uucIgBRNqP11zfg" width="200px" height:170px>
